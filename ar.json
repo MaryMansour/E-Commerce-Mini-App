@@ -1,0 +1,26 @@
+{
+    "common": {
+      "welcome": "مرحبًا بكم في تطبيقنا للتجارة الإلكترونية",
+      "addToCart": "أضف إلى السلة",
+      "removeFromCart": "إزالة من السلة",
+      "addToFavorites": "أضف إلى المفضلة",
+      "removeFromFavorites": "إزالة من المفضلة",
+      "viewDetails": "عرض التفاصيل",
+      "cart": "السلة",
+      "favorites": "المفضلة",
+      "products": "المنتجات",
+      "price": "السعر",
+      "quantity": "الكمية",
+      "total": "المجموع",
+      "subtotal": "المجموع الفرعي",
+      "checkout": "الدفع",
+      "continueShopping": "مواصلة التسوق",
+      "emptyCart": "سلة التسوق فارغة",
+      "emptyFavorites": "قائمة المفضلة فارغة"
+    },
+    "product": {
+      "description": "الوصف",
+      "features": "الميزات",
+      "reviews": "التقييمات"
+    }
+  }

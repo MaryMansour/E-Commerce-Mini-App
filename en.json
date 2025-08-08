@@ -1,0 +1,26 @@
+{
+    "common": {
+      "welcome": "Welcome to our E-Commerce App",
+      "addToCart": "Add to Cart",
+      "removeFromCart": "Remove from Cart",
+      "addToFavorites": "Add to Favorites",
+      "removeFromFavorites": "Remove from Favorites",
+      "viewDetails": "View Details",
+      "cart": "Cart",
+      "favorites": "Favorites",
+      "products": "Products",
+      "price": "Price",
+      "quantity": "Quantity",
+      "total": "Total",
+      "subtotal": "Subtotal",
+      "checkout": "Checkout",
+      "continueShopping": "Continue Shopping",
+      "emptyCart": "Your cart is empty",
+      "emptyFavorites": "Your favorites list is empty"
+    },
+    "product": {
+      "description": "Description",
+      "features": "Features",
+      "reviews": "Reviews"
+    }
+  }
